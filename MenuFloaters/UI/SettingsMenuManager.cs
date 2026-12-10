@@ -50,7 +50,7 @@ internal class SettingsMenuManager : IInitializable, IDisposable, INotifyPropert
 
     public void Initialize()
     {
-#if V1_40_3
+#if V1_47_0
         BeatSaberMarkupLanguage.Settings.BSMLSettings.Instance?.AddSettingsMenu(MenuName, ResourcePath, this);
 #else
         BeatSaberMarkupLanguage.Settings.BSMLSettings.instance?.AddSettingsMenu(MenuName, ResourcePath, this);
@@ -59,7 +59,7 @@ internal class SettingsMenuManager : IInitializable, IDisposable, INotifyPropert
 
     public void Dispose()
     {
-#if V1_40_3
+#if V1_47_0
         BeatSaberMarkupLanguage.Settings.BSMLSettings.Instance?.RemoveSettingsMenu(this);
 #else
         BeatSaberMarkupLanguage.Settings.BSMLSettings.instance?.RemoveSettingsMenu(this);
@@ -72,7 +72,7 @@ internal class SettingsMenuManager : IInitializable, IDisposable, INotifyPropert
     {
         if (_spawnAreaSliderX != null)
         {
-#if V1_40_3
+#if V1_47_0
             CurvedTextMeshPro tmpComponent = _spawnAreaSliderX.Slider.GetComponentInChildren<CurvedTextMeshPro>();
 #else
             CurvedTextMeshPro tmpComponent = _spawnAreaSliderX.slider.GetComponentInChildren<CurvedTextMeshPro>();
@@ -85,7 +85,7 @@ internal class SettingsMenuManager : IInitializable, IDisposable, INotifyPropert
         
         if (_spawnAreaSliderY != null)
         {
-#if V1_40_3
+#if V1_47_0
             CurvedTextMeshPro tmpComponent = _spawnAreaSliderY.Slider.GetComponentInChildren<CurvedTextMeshPro>();
 #else
             CurvedTextMeshPro tmpComponent = _spawnAreaSliderY.slider.GetComponentInChildren<CurvedTextMeshPro>();
@@ -98,7 +98,7 @@ internal class SettingsMenuManager : IInitializable, IDisposable, INotifyPropert
         
         if (_spawnAreaSliderZ != null)
         {
-#if V1_40_3
+#if V1_47_0
             CurvedTextMeshPro tmpComponent = _spawnAreaSliderZ.Slider.GetComponentInChildren<CurvedTextMeshPro>();
 #else
             CurvedTextMeshPro tmpComponent = _spawnAreaSliderZ.slider.GetComponentInChildren<CurvedTextMeshPro>();
