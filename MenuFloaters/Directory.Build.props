@@ -29,7 +29,7 @@
     <PluginId>MenuFloaters</PluginId>
     <PluginName>MenuFloaters</PluginName>
     <Authors>TheBlackParrot</Authors>
-    <Version>0.0.4+$(GameVersion).modpack.1</Version>
+    <Version>0.0.4+modpack.1</Version>
     <Description>Changes the amount of LevitatingNote that are present in the menu environment</Description>
     <!--<PluginIcon></PluginIcon>-->
     <ProjectSource>https://github.com/TheBlackParrot/MenuFloaters</ProjectSource>
