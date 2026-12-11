@@ -128,8 +128,11 @@ internal class LevitatingNoteManager : IInitializable, IDisposable
 
     public void Dispose()
     {
-        Object.DestroyImmediate(_container);
-        _menuEnvironment?.Find("Notes").gameObject.SetActive(true);
+        // Dispose only runs when the menu scene is torn down (soft restart / quit). The container lives under the
+        // menu environment, so Unity is already destroying it along with "Notes"; DestroyImmediate or re-activating
+        // "Notes" here logs "Destroying object multiple times" / "can not be made active when being destroyed".
+        if (_container != null) Object.Destroy(_container);
+        _menuEnvironment = null;
     }
     
     public void Enable()
