@@ -128,8 +128,8 @@ internal class LevitatingNoteManager : IInitializable, IDisposable
 
     public void Dispose()
     {
-        Object.DestroyImmediate(_container);
-        _menuEnvironment?.Find("Notes").gameObject.SetActive(true);
+        if (_container != null) Object.Destroy(_container);
+        _menuEnvironment = null;
     }
     
     public void Enable()
